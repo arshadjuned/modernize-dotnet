@@ -15,6 +15,7 @@ This changelog applies to the custom agent available in this repo for Copilot CL
 
 ### Added
 - Add webforms-to-blazor-upgrade scenario
+- 
 
 ### Changed
 - Drop ".NET" qualifier from Aspire branding

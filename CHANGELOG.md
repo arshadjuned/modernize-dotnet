@@ -23,6 +23,7 @@ This changelog applies to the custom agent available in this repo for Copilot CL
 
 ## 1.0.1133-preview1
 
+
 ### Added
 - Azure SDK migration skills for upgrading Azure SDK dependencies
 
